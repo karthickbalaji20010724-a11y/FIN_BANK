@@ -1,2 +1,0 @@
-# FIN_BANK
-FIN_BANK Project
